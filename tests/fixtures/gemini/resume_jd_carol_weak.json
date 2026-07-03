@@ -1,0 +1,9 @@
+{
+  "match_score": 28,
+  "matching_skills": [],
+  "missing_skills": ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Docker", "AWS", "LLM / GenAI", "CI/CD"],
+  "relevant_experience": "3 years of frontend development in React/TypeScript; no backend or Python experience.",
+  "potential_concerns": ["No Python or backend experience", "Role is a senior backend/AI position"],
+  "ai_summary": "Not a fit: the candidate is a frontend developer with no Python, backend, cloud, or LLM experience required for this senior backend AI role.",
+  "hiring_recommendation": "Not a fit — reject"
+}

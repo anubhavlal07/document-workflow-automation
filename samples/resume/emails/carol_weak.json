@@ -1,0 +1,8 @@
+{
+  "sender_email": "carol.smith@example.com",
+  "sender_name": "Carol Smith",
+  "subject": "Application - Frontend Developer background",
+  "body_text": "Hello,\n\nI'm interested in the engineering role and have attached my resume.\n\nRegards,\nCarol Smith",
+  "received_at": "2024-06-15T11:30:00Z",
+  "attachments": ["../resumes/carol_weak.pdf"]
+}

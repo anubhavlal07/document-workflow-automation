@@ -1,0 +1,8 @@
+{
+  "sender_email": "alice.nguyen@example.com",
+  "sender_name": "Alice Nguyen",
+  "subject": "Application for Senior Python Engineer (AI)",
+  "body_text": "Hello,\n\nPlease find my resume attached for the Senior Python Engineer (AI) role. I have 7 years of Python experience and have shipped LLM-powered services in production.\n\nBest,\nAlice Nguyen",
+  "received_at": "2024-06-15T09:00:00Z",
+  "attachments": ["../resumes/alice_strong.pdf"]
+}

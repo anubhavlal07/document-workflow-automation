@@ -1,0 +1,14 @@
+{
+  "customer_name": "Sam Patel",
+  "company": "DesignHub",
+  "issue_summary": "Customer requests a dark mode for the dashboard",
+  "detailed_description": "The customer is happy with the product and suggests adding a dark mode to the dashboard as a future enhancement. They explicitly note it is not urgent.",
+  "category": "Feature Request",
+  "priority": "Low",
+  "priority_reason": "Non-urgent enhancement suggestion.",
+  "sentiment": "Positive",
+  "product": "Dashboard",
+  "suggested_department": "Product Team",
+  "tags": ["feature request", "dark mode", "ui"],
+  "confidence": 0.94
+}

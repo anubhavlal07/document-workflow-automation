@@ -1,0 +1,28 @@
+# Postgres 16 with the pgvector extension preinstalled.
+# This IS a Supabase-compatible Postgres (same engine + pgvector). It is the
+# reliable, credential-free local database used by the offline demo.
+#
+#   docker compose up -d db
+#
+# Alternative: `npx supabase start` gives the same Postgres plus Studio + Storage;
+# point DATABASE_URL at that instance instead (see README).
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: anthrasync-db
+    environment:
+      POSTGRES_USER: anthrasync
+      POSTGRES_PASSWORD: anthrasync
+      POSTGRES_DB: anthrasync
+    ports:
+      - "5432:5432"
+    volumes:
+      - anthrasync_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U anthrasync -d anthrasync"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  anthrasync_pgdata:

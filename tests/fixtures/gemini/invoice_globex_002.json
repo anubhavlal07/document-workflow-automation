@@ -1,0 +1,20 @@
+{
+  "vendor": "Globex Corporation",
+  "vendor_uid": "US-98-7654321",
+  "vendor_iban": "US64 SVBK USXX XXXX 1234 56",
+  "invoice_number": "GBX-5567",
+  "invoice_date": "2024-06-10",
+  "due_date": "2024-06-25",
+  "net_amount": 1500.00,
+  "vat_amount": 150.00,
+  "vat_percent": 10,
+  "gross_amount": 1700.00,
+  "currency": "USD",
+  "cost_center": null,
+  "line_items": [
+    {"description": "Cloud hosting (month)", "quantity": 3, "unit_price": 400.00, "amount": 1200.00},
+    {"description": "Premium support", "quantity": 1, "unit_price": 300.00, "amount": 300.00}
+  ],
+  "confidence": 0.83,
+  "anomalies": ["Stated gross 1700.00 does not equal net 1500.00 + VAT 150.00"]
+}

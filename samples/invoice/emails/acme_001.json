@@ -1,0 +1,8 @@
+{
+  "sender_email": "billing@acme-supplies.de",
+  "sender_name": "Acme Supplies Billing",
+  "subject": "Invoice INV-2024-0001 from Acme Supplies GmbH",
+  "body_text": "Dear Anthrasync,\n\nPlease find attached our invoice INV-2024-0001 for the recent delivery. Payment is due by 3 July 2024.\n\nKind regards,\nAcme Supplies Billing",
+  "received_at": "2024-06-03T09:15:00Z",
+  "attachments": ["../pdfs/acme_001.pdf"]
+}

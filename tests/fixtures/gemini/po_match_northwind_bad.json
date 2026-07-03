@@ -1,0 +1,18 @@
+{
+  "vendor_name": "Northwind Traders",
+  "vendor_id": "US-11-2233445",
+  "purchase_order_number": "PO-1002",
+  "invoice_number": "NW-88044",
+  "invoice_date": "2024-06-18",
+  "due_date": "2024-07-18",
+  "currency": "USD",
+  "net_amount": 3260.00,
+  "tax_amount": 260.80,
+  "gross_amount": 3520.80,
+  "line_items": [
+    {"description": "Laptop stand", "quantity": 60, "unit_price": 26.00, "amount": 1560.00},
+    {"description": "USB-C dock", "quantity": 20, "unit_price": 85.00, "amount": 1700.00}
+  ],
+  "confidence": 0.88,
+  "extraction_warnings": []
+}

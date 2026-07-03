@@ -1,0 +1,17 @@
+{
+  "candidate_name": "Bob Martinez",
+  "email": "bob.martinez@example.com",
+  "phone": "+1 512 555 0199",
+  "location": "Austin, TX",
+  "total_experience": "4 years",
+  "current_role": "Backend Developer",
+  "current_company": "WebWorks",
+  "education": "B.Sc. Information Systems, University of Texas",
+  "technical_skills": ["Python", "Django", "Django REST Framework", "MySQL", "Docker", "Git", "JavaScript"],
+  "soft_skills": ["Teamwork"],
+  "certifications": [],
+  "languages": ["English", "Spanish"],
+  "projects": ["Internal CRM", "Reporting dashboard"],
+  "linkedin": null,
+  "confidence": 0.9
+}

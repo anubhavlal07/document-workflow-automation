@@ -1,0 +1,8 @@
+{
+  "sender_email": "newsletter@vendor.com",
+  "sender_name": "Vendor Newsletter",
+  "subject": "Our summer catalogue is here!",
+  "body_text": "Check out our latest products. No invoice attached — this email should be ignored by the workflow.",
+  "received_at": "2024-06-11T08:00:00Z",
+  "attachments": []
+}

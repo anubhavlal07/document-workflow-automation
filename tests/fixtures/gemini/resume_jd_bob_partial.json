@@ -1,0 +1,9 @@
+{
+  "match_score": 66,
+  "matching_skills": ["Python", "Docker", "REST APIs"],
+  "missing_skills": ["FastAPI", "PostgreSQL", "SQLAlchemy", "AWS", "LLM / GenAI"],
+  "relevant_experience": "4 years of Python web development with Django and MySQL, plus some Docker exposure.",
+  "potential_concerns": ["No FastAPI or async framework experience", "No LLM/GenAI experience", "Uses MySQL rather than PostgreSQL", "Below the 5+ years requirement"],
+  "ai_summary": "Partial fit: solid Python fundamentals but missing FastAPI, PostgreSQL, AWS and LLM experience, and slightly under the required seniority.",
+  "hiring_recommendation": "Borderline — manual review"
+}

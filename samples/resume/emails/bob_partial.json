@@ -1,0 +1,8 @@
+{
+  "sender_email": "bob.martinez@example.com",
+  "sender_name": "Bob Martinez",
+  "subject": "Backend Developer application",
+  "body_text": "Hi,\n\nI'd like to apply for the Senior Python Engineer role. My resume is attached (DOCX).\n\nThanks,\nBob Martinez",
+  "received_at": "2024-06-15T10:15:00Z",
+  "attachments": ["../resumes/bob_partial.docx"]
+}

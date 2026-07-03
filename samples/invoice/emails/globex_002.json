@@ -1,0 +1,8 @@
+{
+  "sender_email": "ar@globex.com",
+  "sender_name": "Globex Accounts Receivable",
+  "subject": "Your invoice GBX-5567",
+  "body_text": "Hello,\n\nAttached is invoice GBX-5567 for cloud services rendered in May. Please remit payment by 25 June 2024.\n\nThanks,\nGlobex AR",
+  "received_at": "2024-06-10T14:02:00Z",
+  "attachments": ["../pdfs/globex_002.pdf"]
+}

@@ -1,0 +1,21 @@
+{
+  "vendor": "Acme Supplies GmbH",
+  "vendor_uid": "DE123456789",
+  "vendor_iban": "DE89 3704 0044 0532 0130 00",
+  "invoice_number": "INV-2024-0001",
+  "invoice_date": "2024-06-03",
+  "due_date": "2024-07-03",
+  "net_amount": 1000.00,
+  "vat_amount": 190.00,
+  "vat_percent": 19,
+  "gross_amount": 1190.00,
+  "currency": "EUR",
+  "cost_center": "CC-4200",
+  "line_items": [
+    {"description": "Steel brackets (set)", "quantity": 40, "unit_price": 12.50, "amount": 500.00},
+    {"description": "Mounting screws M6 (box)", "quantity": 20, "unit_price": 7.50, "amount": 150.00},
+    {"description": "Assembly service (hours)", "quantity": 10, "unit_price": 35.00, "amount": 350.00}
+  ],
+  "confidence": 0.96,
+  "anomalies": []
+}

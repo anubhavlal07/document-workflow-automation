@@ -1,0 +1,18 @@
+{
+  "vendor_name": "Northwind Traders",
+  "vendor_id": "US-11-2233445",
+  "purchase_order_number": "PO-1003",
+  "invoice_number": "NW-88090",
+  "invoice_date": "2024-06-20",
+  "due_date": "2024-07-20",
+  "currency": "USD",
+  "net_amount": 1970.00,
+  "tax_amount": 157.60,
+  "gross_amount": 2127.60,
+  "line_items": [
+    {"description": "Wireless mouse", "quantity": 97, "unit_price": 10.00, "amount": 970.00},
+    {"description": "Mechanical keyboard", "quantity": 50, "unit_price": 20.00, "amount": 1000.00}
+  ],
+  "confidence": 0.91,
+  "extraction_warnings": ["Invoice notes a partial shipment (97 of 100 mice)"]
+}

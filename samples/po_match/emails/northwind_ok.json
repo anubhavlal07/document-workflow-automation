@@ -1,0 +1,8 @@
+{
+  "sender_email": "billing@northwind.com",
+  "sender_name": "Northwind Traders",
+  "subject": "Invoice NW-88012 for PO-1001",
+  "body_text": "Hi Procurement,\n\nPlease find our invoice NW-88012 against purchase order PO-1001 for the delivered furniture.\n\nRegards,\nNorthwind Traders",
+  "received_at": "2024-06-12T10:30:00Z",
+  "attachments": ["../invoices/northwind_ok.pdf"]
+}

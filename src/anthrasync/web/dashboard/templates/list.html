@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}{{ wf.label }}{% endblock %}
+{% block content %}
+<h1>{{ wf.label }}</h1>
+<p class="muted"><a href="/dashboard">&larr; all workflows</a></p>
+<table>
+  <thead><tr>{% for col in columns %}<th>{{ col.replace('_',' ') }}</th>{% endfor %}<th></th></tr></thead>
+  <tbody>
+  {% for row in rows %}
+    <tr>
+      {% for col in columns %}
+        <td>
+          {% if col == status_attr %}
+            <span class="badge {{ badge(row[col]) }}">{{ row[col] }}</span>
+          {% elif col == 'needs_review' %}
+            {% if row[col] %}<span class="flag">● review</span>{% else %}<span class="muted">ok</span>{% endif %}
+          {% else %}{{ row.get(col) if row.get(col) is not none else '—' }}{% endif %}
+        </td>
+      {% endfor %}
+      <td><a class="rowlink" href="/dashboard/{{ key }}/{{ row['id'] }}">open →</a></td>
+    </tr>
+  {% else %}
+    <tr><td colspan="{{ columns|length + 1 }}" class="muted">No records yet.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

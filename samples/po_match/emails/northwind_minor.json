@@ -1,0 +1,8 @@
+{
+  "sender_email": "billing@northwind.com",
+  "sender_name": "Northwind Traders",
+  "subject": "Invoice NW-88090 for PO-1003",
+  "body_text": "Hi Procurement,\n\nInvoice NW-88090 for PO-1003. Note we shipped 97 of the 100 mice ordered; the remainder is backordered.\n\nRegards,\nNorthwind Traders",
+  "received_at": "2024-06-20T09:05:00Z",
+  "attachments": ["../invoices/northwind_minor.pdf"]
+}

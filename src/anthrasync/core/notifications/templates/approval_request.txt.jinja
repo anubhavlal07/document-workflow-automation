@@ -1,0 +1,10 @@
+Invoice approval requested
+
+An invoice from {{ vendor }} is awaiting your approval for department(s): {{ departments }}.
+
+Invoice #: {{ invoice_number }}
+Amount:    {{ currency }} {{ gross_amount }}
+Due date:  {{ due_date or "-" }}
+
+Approve: {{ approve_url }}
+Reject:  {{ reject_url }}

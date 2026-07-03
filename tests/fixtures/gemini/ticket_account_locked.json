@@ -1,0 +1,14 @@
+{
+  "customer_name": "Mark Reilly",
+  "company": "Bright Labs",
+  "issue_summary": "Customer is locked out of their account and needs urgent access",
+  "detailed_description": "The customer cannot log in after several failed attempts and reports being locked out. They have an urgent client deadline and need access restored quickly.",
+  "category": "Account Access",
+  "priority": "High",
+  "priority_reason": "Customer is blocked from using the product.",
+  "sentiment": "Negative",
+  "product": "Account",
+  "suggested_department": "Technical Support",
+  "tags": ["account access", "lockout", "login"],
+  "confidence": 0.9
+}

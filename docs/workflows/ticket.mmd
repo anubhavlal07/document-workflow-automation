@@ -1,0 +1,12 @@
+flowchart TD
+  A["Email inbox"] -->|support email (body)| D["Gemini triage\nTicketExtraction JSON"]
+  D --> E["Validate + normalize\ncategory · dedupe tags · email"]
+  E --> P["Priority escalation\nAI priority + business rules\n(keywords, sentiment)"]
+  P --> R["Configurable routing\ncategory -> team"]
+  R --> RAG["RAG (pgvector)\nembed issue -> top-k KB -> suggested reply"]
+  RAG --> G["Create ticket\nstatus = Open, ref = TKT-#####"]
+  G --> ACK["Acknowledgement email to customer\n(ticket id, summary, ETA)"]
+  ACK --> AU["Audit: created · assigned · acknowledged"]
+  AU --> H["Agent review dashboard\nedit · reassign · reprioritize · notes"]
+  H --> L["Lifecycle\nOpen -> In Progress -> Waiting for Customer\n-> Resolved -> Closed (reopen)"]
+  L --> AU2["Audit trail"]

@@ -1,0 +1,7 @@
+{
+  "sender_email": "jane.doe@acmeco.com",
+  "sender_name": "Jane Doe",
+  "subject": "Charged twice this month!",
+  "body_text": "Hi,\n\nI've been charged twice for my subscription this month - there are two identical charges on my card. This is really frustrating. Please refund the duplicate charge immediately.\n\nJane Doe\nAcme Co",
+  "received_at": "2024-06-14T08:20:00Z"
+}

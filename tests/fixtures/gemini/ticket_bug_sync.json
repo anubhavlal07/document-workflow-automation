@@ -1,0 +1,14 @@
+{
+  "customer_name": "Lisa Berg",
+  "company": "Nordwave",
+  "issue_summary": "Data is not syncing across the customer's devices since this morning",
+  "detailed_description": "The customer reports a sync error and that recent changes are not propagating from their phone to their laptop since this morning.",
+  "category": "Bug Report",
+  "priority": "Medium",
+  "priority_reason": "Functional issue affecting the customer's workflow.",
+  "sentiment": "Negative",
+  "product": "Sync",
+  "suggested_department": "Technical Support",
+  "tags": ["bug", "sync", "cross-device"],
+  "confidence": 0.88
+}

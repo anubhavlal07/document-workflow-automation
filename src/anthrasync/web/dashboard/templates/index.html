@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Anthrasync — Dashboard{% endblock %}
+{% block content %}
+<h1>Workflows</h1>
+<div class="cards">
+  {% for key, wf in workflows.items() %}
+  <a class="card" href="/dashboard/{{ key }}">
+    <h3>{{ wf.label }}</h3>
+    <p>{{ counts.get(key, 0) }} record(s)</p>
+  </a>
+  {% endfor %}
+</div>
+{% endblock %}

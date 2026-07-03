@@ -1,0 +1,20 @@
+flowchart TD
+  A["Email inbox"] -->|resume PDF/DOCX| B{"Supported attachment?"}
+  B -- no --> Z["Ignore"]
+  B -- yes --> C["Extract text\nPyMuPDF (PDF) / python-docx (DOCX)"]
+  C --> D["Gemini parse\nCandidateExtraction JSON"]
+  D --> E["Validate\ndedupe skills · email/phone · experience"]
+  E --> F["JD match (2nd Gemini pass)\nscore 0-100 · matching/missing skills\nsummary · recommendation"]
+  F --> S["Semantic similarity\nembeddings (pgvector cosine)"]
+  S --> G{"Shortlisting rule"}
+  G -->|score >= 80| SH["Shortlisted"]
+  G -->|60-79| MR["Manual Review"]
+  G -->|< 60| RJ["Rejected"]
+  SH --> ST["Store candidate + resume"]
+  MR --> ST
+  RJ --> ST
+  ST --> SC{"Shortlisted?"}
+  SC -->|yes| IV["Send interview invite + calendar .ics\nstatus = Interview Scheduled"]
+  SC -->|no| RV["Recruiter review dashboard\noverride · notes · status"]
+  IV --> AU["Audit trail"]
+  RV --> AU

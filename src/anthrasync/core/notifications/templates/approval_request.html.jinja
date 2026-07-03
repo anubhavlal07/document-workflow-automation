@@ -1,0 +1,17 @@
+{% extends "_base.html.jinja" %}
+{% block body %}
+<h2 style="margin:0 0 12px;font-size:20px;">Invoice approval requested</h2>
+<p style="margin:0 0 16px;color:#334155;">
+  An invoice from <strong>{{ vendor }}</strong> is awaiting your approval for the
+  department(s): <strong>{{ departments }}</strong>.
+</p>
+<table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;margin:0 0 20px;">
+  <tr><td style="padding:6px 0;color:#64748b;">Invoice #</td><td style="padding:6px 0;text-align:right;font-weight:600;">{{ invoice_number }}</td></tr>
+  <tr><td style="padding:6px 0;color:#64748b;">Amount</td><td style="padding:6px 0;text-align:right;font-weight:600;">{{ currency }} {{ gross_amount }}</td></tr>
+  <tr><td style="padding:6px 0;color:#64748b;">Due date</td><td style="padding:6px 0;text-align:right;">{{ due_date or "—" }}</td></tr>
+</table>
+<p style="margin:0 0 8px;">
+  <a href="{{ approve_url }}" style="display:inline-block;background:#16a34a;color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;font-weight:600;margin-right:8px;">Approve</a>
+  <a href="{{ reject_url }}" style="display:inline-block;background:#dc2626;color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;font-weight:600;">Reject</a>
+</p>
+{% endblock %}

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# uv
+.uv/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime artifacts (offline adapters write here)
+outbox/
+storage/
+Tasks/
+Scripts/
+*.log
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Recorded LLM cache (golden fixtures under tests/ are the source of truth)
+.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# Keep the tasks brief out of the packaged repo history if desired (kept for reference)

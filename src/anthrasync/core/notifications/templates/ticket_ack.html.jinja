@@ -1,0 +1,12 @@
+{% extends "_base.html.jinja" %}
+{% block body %}
+<h2 style="margin:0 0 12px;font-size:20px;">We've received your request</h2>
+<p style="margin:0 0 16px;color:#334155;">Hi {{ customer_name }}, thanks for contacting support. Your ticket has been logged and routed to the right team.</p>
+<table role="presentation" cellpadding="0" cellspacing="0" width="100%" style="border-collapse:collapse;margin:0 0 18px;">
+  <tr><td style="padding:6px 0;color:#64748b;">Ticket ID</td><td style="padding:6px 0;text-align:right;font-weight:600;">{{ ticket_ref }}</td></tr>
+  <tr><td style="padding:6px 0;color:#64748b;">Summary</td><td style="padding:6px 0;text-align:right;">{{ issue_summary }}</td></tr>
+  <tr><td style="padding:6px 0;color:#64748b;">Status</td><td style="padding:6px 0;text-align:right;">{{ status }}</td></tr>
+  <tr><td style="padding:6px 0;color:#64748b;">Expected response</td><td style="padding:6px 0;text-align:right;">{{ response_time }}</td></tr>
+</table>
+<p style="margin:0;color:#64748b;font-size:13px;">You can reply to this email to add more detail to your ticket.</p>
+{% endblock %}

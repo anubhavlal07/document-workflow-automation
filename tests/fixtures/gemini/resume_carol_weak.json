@@ -1,0 +1,17 @@
+{
+  "candidate_name": "Carol Smith",
+  "email": "carol.smith@example.com",
+  "phone": "+44 20 7946 0000",
+  "location": "London, UK",
+  "total_experience": "3 years",
+  "current_role": "Frontend Developer",
+  "current_company": "PixelPerfect",
+  "education": "B.A. Digital Media, University of the Arts London",
+  "technical_skills": ["JavaScript", "TypeScript", "React", "HTML", "CSS", "Figma", "Redux"],
+  "soft_skills": ["Collaboration"],
+  "certifications": [],
+  "languages": ["English"],
+  "projects": ["E-commerce storefront UI", "Marketing website"],
+  "linkedin": null,
+  "confidence": 0.93
+}

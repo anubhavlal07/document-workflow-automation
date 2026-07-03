@@ -1,0 +1,9 @@
+{
+  "match_score": 92,
+  "matching_skills": ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Docker", "AWS", "LLM / GenAI", "REST APIs", "CI/CD"],
+  "missing_skills": [],
+  "relevant_experience": "7 years of Python backend work including FastAPI services and a production LLM extraction pipeline deployed on AWS.",
+  "potential_concerns": [],
+  "ai_summary": "Excellent fit: strong Python/FastAPI/PostgreSQL background with hands-on LLM/RAG and AWS deployment experience that maps directly to the role's requirements.",
+  "hiring_recommendation": "Strong fit — shortlist"
+}

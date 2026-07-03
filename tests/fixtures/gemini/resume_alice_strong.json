@@ -1,0 +1,17 @@
+{
+  "candidate_name": "Alice Nguyen",
+  "email": "alice.nguyen@example.com",
+  "phone": "+1 415 555 0132",
+  "location": "San Francisco, CA",
+  "total_experience": "7 years",
+  "current_role": "Senior Python Engineer",
+  "current_company": "DataForge",
+  "education": "B.Sc. Computer Science, UC Berkeley",
+  "technical_skills": ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Docker", "AWS", "LLM/GenAI", "RAG", "REST APIs", "CI/CD", "pytest", "Redis"],
+  "soft_skills": ["Communication", "Ownership"],
+  "certifications": ["AWS Certified Solutions Architect"],
+  "languages": ["English", "Vietnamese"],
+  "projects": ["Invoice automation platform", "Semantic search service"],
+  "linkedin": "linkedin.com/in/alicenguyen",
+  "confidence": 0.95
+}

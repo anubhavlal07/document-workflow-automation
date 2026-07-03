@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% block title %}{{ wf.label }} #{{ record.id }}{% endblock %}
+{% block content %}
+<h1>{{ wf.label }} #{{ record.id }}
+  <span class="badge {{ badge(record[status_attr]) }}">{{ record[status_attr] }}</span>
+  {% if record.get('needs_review') %}<span class="flag">● needs review</span>{% endif %}
+</h1>
+<p class="muted"><a href="/dashboard/{{ key }}">&larr; back to {{ wf.label }}</a></p>
+
+{% if record.get('anomalies') %}
+  <h2>Anomalies</h2>
+  {% for a in record['anomalies'] %}<div class="anomaly">⚠ {{ a }}</div>{% endfor %}
+{% endif %}
+
+<div class="grid2">
+  <div class="panel">
+    <h2>Record</h2>
+    <dl class="kv">
+      {% for k, v in record.items() if k not in ('anomalies',) %}
+        <dt>{{ k.replace('_',' ') }}</dt>
+        <dd>
+          {% if v is iterable and v is not string and v is not mapping %}
+            {% if v and v[0] is mapping %}
+              <table style="margin-top:4px">
+                <thead><tr>{% for c in v[0].keys() %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+                <tbody>{% for item in v %}<tr>{% for c in item.values() %}<td>{{ c if c is not none else '—' }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+              </table>
+            {% else %}{{ v|join(', ') if v else '—' }}{% endif %}
+          {% else %}{{ v if v is not none else '—' }}{% endif %}
+        </dd>
+      {% endfor %}
+    </dl>
+  </div>
+
+  <div class="panel">
+    <h2>Review</h2>
+    <form method="post" action="/dashboard/{{ key }}/{{ record.id }}/review">
+      {% for f in wf.editable_fields %}
+        {% set val = record.get(f) %}
+        <label>{{ f.replace('_',' ') }}</label>
+        {% if val is boolean %}
+          <select name="edit__{{ f }}"><option value="true" {{ 'selected' if val }}>true</option><option value="false" {{ 'selected' if not val }}>false</option></select>
+        {% elif val is iterable and val is not string %}
+          <input type="text" name="edit__{{ f }}" value="{{ val|join(', ') if val else '' }}" placeholder="comma,separated">
+        {% else %}
+          <input type="text" name="edit__{{ f }}" value="{{ val if val is not none else '' }}">
+        {% endif %}
+      {% endfor %}
+      <label>Comment</label>
+      <textarea name="comment" rows="2" placeholder="Reviewer note (optional)"></textarea>
+      <input type="hidden" name="actor" value="dashboard-user">
+      <div class="actions">
+        <button class="btn btn-primary" name="action" value="save">Save edits</button>
+        {% for act in available_actions %}
+          <button class="btn {{ 'btn-approve' if act in ('approve','shortlist','resolve','close','start') else 'btn-reject' if act in ('reject',) else 'btn-ghost' }}" name="action" value="{{ act }}">{{ act }}</button>
+        {% endfor %}
+      </div>
+    </form>
+  </div>
+</div>
+
+<h2>Audit trail</h2>
+<table>
+  <thead><tr><th>#</th><th>action</th><th>actor</th><th>from → to</th><th>changes</th><th>comment</th><th>at</th></tr></thead>
+  <tbody>
+  {% for a in audit %}
+    <tr>
+      <td>{{ a.id }}</td><td>{{ a.action }}</td><td>{{ a.actor }}</td>
+      <td>{{ (a.from_status ~ ' → ' ~ a.to_status) if a.to_status else '—' }}</td>
+      <td class="muted">{{ a.changes if a.changes else '—' }}</td>
+      <td>{{ a.comment or '—' }}</td>
+      <td class="muted">{{ a.created_at }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

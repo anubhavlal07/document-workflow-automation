@@ -1,0 +1,19 @@
+flowchart TD
+  A["Email inbox"] -->|invoice PDF| C["Extract PDF text"]
+  C --> D["Gemini extraction\nPoInvoiceExtraction (incl. PO number)"]
+  D --> E["Clean & validate"]
+  E --> F["Retrieve Purchase Order from DB\nby PO number"]
+  F --> G["Deterministic MATCH ENGINE\nvendor · PO# · currency · line items\nqty · unit price · net · tax · total\n(± tolerance)"]
+  G --> H["Discrepancy summary\n(typed, severity-tagged)"]
+  H --> I{"Business rules"}
+  I -->|no discrepancies| J["Ready for Payment"]
+  I -->|minor only| K["Procurement Review"]
+  I -->|major / no PO| L["Rejected"]
+  J --> M["Store invoice + PO ref + match details"]
+  K --> M
+  L --> M
+  M --> N["Procurement review dashboard\noverride · approve · reject · comment"]
+  N --> O{"Approve / Reject / Override"}
+  O -->|approve| J
+  O -->|reject| L
+  M --> AU["Audit trail"]

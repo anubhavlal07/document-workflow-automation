@@ -1,0 +1,19 @@
+flowchart TD
+  A["Email inbox (IMAP / file)"] -->|new email| B{"PDF attachment?"}
+  B -- no --> Z["Ignore (logged)"]
+  B -- yes --> C["Extract PDF text (PyMuPDF)"]
+  C --> D["Gemini structured extraction\nInvoiceExtraction JSON"]
+  D --> E["Clean & validate\nDecimal money, ISO dates, dedupe hash"]
+  E --> F{"Duplicate / anomaly / low confidence?"}
+  F -->|yes| R["needs_review = true"]
+  E --> G["Store original PDF + invoice record\nstatus = Draft"]
+  R --> G
+  G --> AU["Audit: created"]
+  AU --> H["Manual review dashboard\nedit fields, pick departments, Send for Approval"]
+  H --> J[["Approval sweep (scheduled)"]]
+  J --> K["Email department approver(s)"]
+  K --> L{"Approve / Reject"}
+  L -->|approve| M["Fully Approved"]
+  L -->|reject| N["Rejected"]
+  M --> O["Audit trail"]
+  N --> O

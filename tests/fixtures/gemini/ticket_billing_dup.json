@@ -1,0 +1,14 @@
+{
+  "customer_name": "Jane Doe",
+  "company": "Acme Co",
+  "issue_summary": "Customer was charged twice this month and wants the duplicate refunded",
+  "detailed_description": "The customer reports two identical subscription charges on their card within the same billing cycle and is requesting an immediate refund of the duplicate charge.",
+  "category": "Billing",
+  "priority": "High",
+  "priority_reason": "Financial impact: a duplicate charge is affecting the customer.",
+  "sentiment": "Negative",
+  "product": "Subscription",
+  "suggested_department": "Finance",
+  "tags": ["billing", "duplicate charge", "refund"],
+  "confidence": 0.92
+}
