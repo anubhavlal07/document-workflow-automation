@@ -48,9 +48,9 @@ class Settings(BaseSettings):
     # --- Gemini ----------------------------------------------------------
     gemini_mode: GeminiMode = GeminiMode.REPLAY
     gemini_api_key: str = ""
-    gemini_model_extract: str = "gemini-2.5-flash"
-    gemini_model_classify: str = "gemini-2.5-flash-lite"
-    gemini_model_reason: str = "gemini-2.5-pro"
+    gemini_model_extract: str = "gemini-3.5-flash"
+    gemini_model_classify: str = "gemini-3.5-flash-lite"
+    gemini_model_reason: str = "gemini-3.5-flash"
     gemini_embed_model: str = "gemini-embedding-001"
     gemini_embed_dim: int = 768
 
