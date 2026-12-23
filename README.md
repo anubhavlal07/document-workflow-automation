@@ -37,7 +37,7 @@ email ingest → text extract → Gemini structured extraction → validate/clea
   priority escalation, shortlisting).
 - **Resilience**: retries with backoff, idempotency (Message-ID + dedupe hashing), a dead-letter
   table, confidence/anomaly-based routing to human review, structured logs with correlation ids.
-- **82 tests** (81 unit + a full end-to-end integration test across all four workflows), run in CI against Postgres with pgvector.
+- **87 tests** (81 unit + a full end-to-end integration test across all four workflows).
 
 ## Quick start
 
