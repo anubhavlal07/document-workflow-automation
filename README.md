@@ -1,5 +1,7 @@
 # Anthrasync — AI Automation Platform
 
+![Document Automation Platform](docs/banner.png)
+
 A single Python/FastAPI application implementing **all four** Round-3 assessment
 workflows on one shared core:
 
@@ -9,6 +11,8 @@ workflows on one shared core:
 | 2 | **PO Matching & Validation** | Extract invoice → match against a Purchase Order (± tolerance) → discrepancy detection → payment routing |
 | 3 | **Resume Screening & Scheduling** | Parse resume (PDF/DOCX) → score vs job description → shortlist → interview invite + calendar event |
 | 4 | **Support Ticket Automation** | Classify/prioritize email → route to team → acknowledge → ticket lifecycle (+ RAG reply suggestions) |
+
+![Review dashboard showing purchase order matching results](docs/screenshot.png)
 
 All four share one pipeline:
 
