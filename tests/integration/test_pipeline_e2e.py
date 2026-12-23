@@ -9,6 +9,7 @@ database cannot be reached.
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 import pytest
@@ -45,6 +46,8 @@ async def test_all_workflows_end_to_end():
         await init_models()
         await run_seed()
     except Exception as exc:  # noqa: BLE001
+        if os.environ.get("CI"):
+            raise
         pytest.skip(f"database unavailable: {exc}")
 
     # --- Task 1: invoice -> Draft, and no-attachment ignored ---
